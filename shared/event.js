@@ -9,8 +9,12 @@ export const EVENT = {
   time: '6:30 PM onwards',
   startISO: '2027-01-07T18:30:00+05:30',
   venue: 'Balaji Sarovar Lawn, Solapur',
-  phone: '+91 84211 37765',
-  phoneRaw: '918421137765',
+  /** WhatsApp booking. */
+  whatsapp: '+91 91851 37765',
+  whatsappRaw: '919185137765',
+  /** Calls about passes. */
+  phone: '+91 81498 86368',
+  phoneRaw: '918149886368',
   site: 'https://bhajanrepost.vercel.app',
   /** Office address for collecting printed passes. Shown only once filled in. */
   officeAddress: '',

@@ -24,7 +24,7 @@ export function Checkout({ qty, total, config, close, done, go }: Props) {
     if (!/^[6-9]\d{9}$/.test(phone)) return setError('Enter a 10-digit mobile number.');
     if (way === 'offline') {
       const text = [`I want to book ${EVENT.nameLatin} passes and pay offline.`, `Name: ${name}`, `Mobile: ${phone}`, ...chosen.map((t) => `${TIERS[t].name}: ${qty[t]}`), `Total: ${rupees(total)}`].join('\n');
-      const url = `https://wa.me/${EVENT.phoneRaw}?text=${encodeURIComponent(text)}`;
+      const url = `https://wa.me/${EVENT.whatsappRaw}?text=${encodeURIComponent(text)}`;
       window.open(url, '_blank', 'noopener');
       return setSent(url);
     }
